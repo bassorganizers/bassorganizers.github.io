@@ -240,13 +240,10 @@ strong { font-weight: 600; }
 .hero__title { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; margin-bottom: 1.5rem; }
 .hero__title-main {
   font-size: clamp(4.2rem, 16vw, 10.5rem); font-weight: 600; line-height: 1; letter-spacing: 0.015em;
+  color: #fbf3e2;
   filter: drop-shadow(0 14px 44px rgba(0,0,0,0.55));
 }
-.hero__title-main .char {
-  display: inline-block; will-change: transform, opacity;
-  background: linear-gradient(180deg, #ffffff 4%, #ffedc8 52%, var(--amber) 100%);
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-}
+.hero__title-main .char { display: inline-block; will-change: transform, opacity; }
 .hero__title-year {
   font-family: var(--mono); font-weight: 400; letter-spacing: 0.42em; padding-left: 0.42em;
   font-size: clamp(0.82rem, 2.2vw, 1.05rem); color: rgba(255,255,255,0.66);
