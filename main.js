@@ -133,7 +133,7 @@
   /* ---------- Countdown ---------- */
   var countdown = document.querySelector(".countdown");
   if (countdown) {
-    var deadline = new Date(countdown.getAttribute("data-deadline") || "2026-10-03T09:00:00-04:00").getTime();
+    var deadline = new Date(countdown.getAttribute("data-deadline") || "2026-10-10T09:00:00-04:00").getTime();
     var cells = {
       days: countdown.querySelector('[data-cd="days"]'),
       hours: countdown.querySelector('[data-cd="hours"]'),
